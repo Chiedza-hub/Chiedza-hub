@@ -41,8 +41,10 @@ I enjoy integrating AI into real-world applications and leveraging modern LLM to
 • System Design
 
 ## 🎨 Fun Facts
-• I live for all types of dance  
-• I love archery 🏹
+
+• I live for all types of dance 
+• I play archery 🏹
+
 ---
 
 > Building at the intersection of software engineering, AI, design, and cybersecurity.
